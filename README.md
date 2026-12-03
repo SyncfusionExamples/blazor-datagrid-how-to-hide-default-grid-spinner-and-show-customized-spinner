@@ -1,59 +1,60 @@
-# Blazor DataGrid - Hide Default Grid Spinner and Show Customized Spinner
+# Blazor DataGrid — Hide Default Grid Spinner and Show Customized Spinner
+
+A sample Blazor application demonstrating how to hide the default loading spinner of the [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) component and show a customized spinner using the [Blazor Spinner](https://www.syncfusion.com/blazor-components/blazor-spinner) component in a Blazor server-side application.
 
 ## Overview
 
-This sample demonstrates how to hide the default loading spinner displayed by the Syncfusion [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) and replace it with a customized loading indicator. The implementation focuses on controlling the loading experience during DataGrid operations by displaying a custom spinner instead of the built-in loading animation. This approach is useful when applications require branded loading indicators, customized animations, or a consistent user experience across multiple components. The sample provides a practical implementation for managing loading states while preserving the built-in functionality of the Syncfusion Blazor DataGrid.
+The default spinner rendered by the DataGrid is hidden with CSS, and a separate `SfSpinner` component is displayed in its place. The custom spinner is shown on the initial grid load and when sorting starts, and it is hidden once the data is bound to the grid.
 
-## Key Features
+## Features
 
-- Demonstrates how to hide the default loading spinner rendered by the Syncfusion Blazor DataGrid.
-- Shows how to display a custom spinner during DataGrid loading operations.
-- Uses custom CSS and UI elements to provide a tailored loading experience.
-- Demonstrates loading-state customization without changing DataGrid functionality.
-- Provides a branded alternative to the default Syncfusion loading indicator.
-- Illustrates how custom loading animations can be integrated into DataGrid workflows.
-- Maintains a seamless user experience during data processing operations.
-- Shows how developers can personalize DataGrid behavior through UI customization techniques.
+- **Default Spinner Hidden** — The built-in `.e-spinner-pane` of the DataGrid is hidden with CSS.
+- **Custom Spinner** — An `SfSpinner` with the `e-spin-overlay` CSS class replaces the default loading indicator.
+- **Grid Event Integration** — The spinner is shown in the `OnLoad` and `OnActionBegin` (sorting) events and hidden in the `DataBound` event.
+- **Paging and Sorting** — A DataGrid with 75 sample orders, with paging and sorting enabled.
+- **Blazor Server Architecture** — Interactive server rendering with the Fluent 2 theme.
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download the repository.
-2. Open the solution file `HideGridSpinner.sln`.
-3. Restore all NuGet packages.
-4. Set the `HideGridSpinner` project as the startup project if required.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`HideGridSpinner.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `HideGridSpinner.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local URL displayed in the terminal after the application starts.
+Open the URL displayed in the terminal after the application starts, and go to the **DataGrid** page.
 
-## Project Structure
+## References
 
-- `Pages/` — contains the Razor page that hosts the Syncfusion Blazor DataGrid and custom spinner implementation.
+**Documentation**:
 
-## Support and Feedback
+* https://help.syncfusion.com/grid-sdk/blazor/data-grid/getting-started-with-server-app
+* https://blazor.syncfusion.com/documentation/spinner/getting-started-webapp
 
-- For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
-- To report an issue specific to this sample, open a GitHub issue in this repository.
-- For feature documentation, see the Syncfusion Blazor DataGrid documentation: https://help.syncfusion.com/grid-sdk/blazor/data-grid/overview
+**Live example**:
 
-## License
-
-This is a Syncfusion sample project provided to demonstrate product usage. Review the [Syncfusion license terms](https://www.syncfusion.com/sales/pricing?category=ui-components) before using Syncfusion components in your own applications.
+* https://blazor.syncfusion.com/demos/datagrid/overview?theme=fluent2
