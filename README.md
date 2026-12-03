@@ -53,7 +53,7 @@ Open the URL displayed in the terminal after the application starts, and go to t
 **Documentation**:
 
 * https://help.syncfusion.com/grid-sdk/blazor/data-grid/getting-started-with-server-app
-* https://blazor.syncfusion.com/documentation/spinner/getting-started-with-server-app
+* https://blazor.syncfusion.com/documentation/spinner/getting-started-webapp
 
 **Live example**:
 
